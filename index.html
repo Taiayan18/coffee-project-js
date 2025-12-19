@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee Project</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <header>
+        <div class="main-header">
+          <div class="center">
+            <div class="logo">
+              <img
+                src="https://preview.colorlib.com/theme/coffee/img/logo.png.webp"
+                alt=""
+              />
+            </div>
+
+            <div class="header-list">
+              <div class="first-list">
+                <h2>Mon-Fri: 8am to 2pm</h2>
+                <h2>Sat-Sun: 11am to 4pm</h2>
+                <h2>(012) 6985 236 7512</h2>
+              </div>
+
+              <ul id="list">
+                <li><a href="">HOME</a></li>
+                <li><a href="">ABOUT</a></li>
+                <li><a href="">COFFEE</a></li>
+                <li><a href="">REVIEW</a></li>
+                <li><a href="">BLOG</a></li>
+                <li><a href="">PAGES</a></li>
+              </ul>
+            </div>
+
+            <div class="menu" onclick="ToggleMenu()">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- HERO SECTION -->
+      <section>
+        <div class="images">
+          <img
+            src="https://preview.colorlib.com/theme/coffee/img/header-bg.jpg.webp"
+            alt=""
+          />
+
+          <div class="center">
+            <div class="word">
+              <h2>Now you can feel the Energy</h2>
+              <h1>
+                Start your day with <br />
+                a black Coffee
+              </h1>
+              <button>BUY NOW</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="vidio-main">
+          <div class="center">
+            <div class="vidio">
+              <a href="https://youtu.be/ARA0AxrnHdM"
+                ><img height="100%" width="100%"
+                  src="https://preview.colorlib.com/theme/coffee/img/video-bg.jpg.webp"
+                  alt=""
+              /><i class="fa-regular fa-circle-play"></i></a>
+            </div>
+            <div class="word-pragraph"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- JS -->
+    <script>
+      let list = document.getElementById("list");
+      list.style.maxHeight = "0px";
+
+      function ToggleMenu() {
+        if (list.style.maxHeight === "0px") {
+          list.style.maxHeight = "400px";
+        } else {
+          list.style.maxHeight = "0px";
+        }
+      }
+    </script>
+  </body>
+</html>

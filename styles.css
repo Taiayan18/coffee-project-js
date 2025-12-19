@@ -1,0 +1,307 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL */
+.container {
+  width: 100%;
+}
+
+.center {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* HEADER */
+.main-header {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.715);
+}
+
+
+.main-header .center {
+  height: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin-left: 20px;
+
+}
+
+.header-list {
+  margin-right: 20px;
+}
+
+.first-list {
+  display: flex;
+  gap: 30px;
+  font-size: 0.7rem;
+  color: white;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  justify-content: end;
+}
+
+ul li {
+  padding: 10px 0;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.menu {
+  font-size: 1.7rem;
+  display: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.images {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.images img {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.images .center {
+  position: relative;
+  height: 100%;
+}
+
+.word {
+  position: absolute;
+  top: 5%;
+  color: white;
+}
+
+.word h2 {
+  font-size: 1.2rem;
+}
+
+.word h1 {
+  font-size: 4.1rem;
+  margin: 10px 0;
+}
+
+.word button {
+  height: 40px;
+  width: 120px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+.word button:hover {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  transition: 0.4s;
+}
+
+.vidio-main .center{
+    border: 1px solid black;
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    border: none;
+}
+
+.vidio{
+    border: 1px solid black;
+    height: 45vh;
+    width: 38vw;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    border: none;
+    background-color: black;
+    position: relative;
+    
+}
+
+.vidio::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* black overlay */
+    z-index: 1;
+    
+}
+
+.vidio a img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    z-index: 0;
+    
+}
+
+.vidio i{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 50px;
+    z-index: 3;
+    cursor: pointer;
+}
+
+.word-pragraph{
+    border: 1px solid black;
+    height: 47vh;
+    width: 30vw;
+   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+   border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .first-list {
+    display: none;
+  }
+  .word{
+    top: 50%;
+    transform:translateY(-50%) ;
+  }
+}
+
+@media (max-width: 772px) {
+  ul {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.5s;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .word h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .word h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 772px) {
+  .first-list {
+    display: none;
+  }
+  .logo {
+    position: absolute;
+  }
+  ul {
+    position: absolute;
+    top: 90px;
+    background-color: rgba(0, 0, 0, 0.783);
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    z-index: 1;
+    transition: all 2s ease;
+  }
+  a {
+    font-size: 1.1rem;
+  }
+  .menu {
+    display: block;
+  }
+  .word h2 {
+    font-size: 1rem;
+  }
+  .word h1 {
+    font-size: 3.2rem;
+  }
+} /* 288px to 576px */
+@media (min-width: 288px) and (max-width: 576px) {
+  .first-list {
+    display: none;
+  }
+  .logo {
+    position: absolute;
+  }
+  ul {
+    position: absolute;
+    top: 90px;
+    background-color: rgba(0, 0, 0, 0.783);
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+    overflow: hidden;
+    backdrop-filter: blur(5px);
+    z-index: 1;
+    transition: all 2s ease;
+  }
+  a {
+    font-size: 1.1rem;
+  }
+  .menu {
+    display: block;
+  }
+  .word {
+    left: 10px;
+  }
+  .word h2 {
+    font-size: 1rem;
+  }
+  .word h1 {
+    font-size: 2.7rem;
+  }
+}
