@@ -120,20 +120,20 @@ a {
 }
 
 .vidio-main .center{
-    border: 1px solid black;
-    height: 60vh;
+    
     width: 100%;
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
     justify-content: center;
     align-items: center;
     gap: 50px;
-    border: none;
+   
 }
 
 .vidio{
     border: 1px solid black;
-    height: 45vh;
-    width: 38vw;
+    height: 48vh;
+    width: 420px;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     border: none;
     background-color: black;
@@ -148,8 +148,9 @@ a {
     left: 0;
     height: 100%;
     width: 100%;
-    background-color: rgba(0, 0, 0, 0.6); /* black overlay */
+    background-color: rgba(0, 0, 0, 0.6); 
     z-index: 1;
+  
     
 }
 
@@ -174,11 +175,40 @@ a {
 }
 
 .word-pragraph{
-    border: 1px solid black;
-    height: 47vh;
+   
+  
     width: 30vw;
    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
-   border: none;
+  padding: 40px 20px;
+
+}
+
+
+
+.word-pragraph h2{
+  font-size: 0.8rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  letter-spacing: 0.1rem;
+  color: #b68e6f;
+}
+
+.word-pragraph h1{
+  margin-block: 10px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  letter-spacing: 0.1rem;
+  font-size: 1.7rem;
+}
+.word-pragraph h3{
+  margin-block: 10px;
+  color: rgba(0, 0, 0, 0.829);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 0.8rem;
+}
+
+.word-pragraph p{
+  margin-block: 20px;
+ 
 }
 
 
@@ -198,8 +228,18 @@ a {
 
 
 
-
 /* RESPONSIVE */
+
+
+@media(min-width:992px) and (max-width:1200px){
+   .word-pragraph h1{
+    font-size: 1.4rem;
+  }
+  .word-pragraph p{
+    font-size: 0.8rem;
+  }
+}
+
 @media (max-width: 992px) {
   .first-list {
     display: none;
@@ -207,6 +247,23 @@ a {
   .word{
     top: 50%;
     transform:translateY(-50%) ;
+  }
+    .vidio-main .center{
+    grid-template-columns: 1fr;
+   place-items: center;
+   
+  }
+  .vidio{
+    width: 90%;
+  }
+  
+  .vidio img{
+    object-fit: cover;
+    
+  }
+
+  .word-pragraph{
+    width: 90%;
   }
 }
 
@@ -237,6 +294,10 @@ a {
     font-size: 2.5rem;
   }
 }
+
+
+
+
 
 @media (min-width: 576px) and (max-width: 772px) {
   .first-list {
@@ -269,7 +330,13 @@ a {
   .word h1 {
     font-size: 3.2rem;
   }
-} /* 288px to 576px */
+} 
+
+
+
+/* 288px to 576px */
+
+
 @media (min-width: 288px) and (max-width: 576px) {
   .first-list {
     display: none;
@@ -303,5 +370,16 @@ a {
   }
   .word h1 {
     font-size: 2.7rem;
+  }
+  .word-pragraph h1{
+    font-size: 1.4rem;
+  }
+
+  .word-pragraph h2{
+    font-size: 0.8rem;
+  }
+
+  .word-pragraph h3{
+    font-size: 0.7rem;
   }
 }
